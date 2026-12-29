@@ -21,3 +21,7 @@ The sound is not in this repository. The author uses "White Noise 50" (60 minute
 ```
 launchctl bootout gui/$(id -u)/com.anaveto.white-noise; rm -r "/Applications/White Noise.app" ~/Library/LaunchAgents/com.anaveto.white-noise.plist
 ```
+
+## Licence
+
+Public domain under the [Unlicense](LICENSE).
