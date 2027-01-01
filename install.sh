@@ -2,6 +2,7 @@
 # Builds the app around an MP3 file, installs it and starts it, now and at each login.
 set -e
 [ -f "$1" ] || { echo "usage: $0 SOUND.mp3" >&2; exit 1; }
+afinfo "$1" >/dev/null 2>&1 || { echo "$1: not a sound file that this Mac can play" >&2; exit 1; }
 src=$(dirname "$0")
 label=com.anaveto.white-noise
 app="/Applications/White Noise.app"
