@@ -12,7 +12,7 @@ Needs macOS 27 or later and the Xcode Command Line Tools (`xcode-select --instal
 git clone https://github.com/anaveto/white-noise-menu-bar && ./white-noise-menu-bar/install.sh SOUND.mp3
 ```
 
-A file that this Mac cannot play is refused. Test: `sh test_install.sh`.
+A file that is no MP3 is refused. Test: `sh test_install.sh`.
 
 The script builds the app with a copy of the MP3 file inside, puts it into `/Applications` and starts it. A launch agent starts it at each login, and again if it crashes.
 
